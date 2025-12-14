@@ -1,0 +1,24 @@
+Nombre: Adonis Lopez
+Email: adonis@gmail.com
+Teléfono: 0964204887
+Descripción:
+Soy muy buen programador
+------------------------------
+Nombre: Juan Perez
+Email: juan@hotmail.com
+Teléfono: 096512348
+Descripción:
+Soy un mal programador :(
+
+------------------------------
+Nombre: Adonis Lopez
+Email: adonislopez@gmail.com
+Teléfono: 0964204887
+Descripción:
+Ingeniero/a de Software Senior con 8 años 
+de experiencia, experto en Java y 
+Spring Boot para desarrollo de microservicios y 
+soluciones backend escalables. Historial
+de liderazgo técnico y optimización de 
+sistemas.
+------------------------------
